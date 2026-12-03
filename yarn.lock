@@ -1070,9 +1070,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mysql2@npm:^3.25.0":
-  version: 3.25.0
-  resolution: "mysql2@npm:3.25.0"
+"mysql2@npm:^3.26.0":
+  version: 3.26.0
+  resolution: "mysql2@npm:3.26.0"
   dependencies:
     aws-ssl-profiles: "npm:^1.1.2"
     generate-function: "npm:^2.3.1"
@@ -1082,7 +1082,7 @@ __metadata:
     sql-escaper: "npm:^1.10.0"
   peerDependencies:
     "@types/node": ">= 8"
-  checksum: 10c0/b5c92189feb2fc426b0742557e9de2efe887ad3b34fbd9ce99d329f5d35f198681230a4e91f26509dbed03f83a12d7f5774731c82748316c981c81db01ca344e
+  checksum: 10c0/376036856a8f3f6c633d1d6af6f77e1f6c2bc3cbe6f1fc778c1f747e25d3b3afa2a844601a47bdd3d117a83203d9b3aa74983aa4b463b55db0512653e34d6dac
   languageName: node
   linkType: hard
 
@@ -1709,7 +1709,7 @@ __metadata:
   dependencies:
     express: "npm:^5.3.0"
     helmet: "npm:^8.3.0"
-    mysql2: "npm:^3.25.0"
+    mysql2: "npm:^3.26.0"
     nodemon: "npm:^3.1.14"
     prettier: "npm:^3.10.1"
     sqlite3: "npm:^6.0.1"
